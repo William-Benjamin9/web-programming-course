@@ -57,5 +57,5 @@
 - [x] Test form submission and validation
 - [x] Test responsive design on mobile devices
 - [x] Test audio player functionality
-- [ ] Create checkpoint
-- [ ] Deploy and generate live link
+- [x] Create checkpoint
+- [x] Deploy and generate live link
